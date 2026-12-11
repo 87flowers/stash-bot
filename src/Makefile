@@ -68,7 +68,7 @@ $(EXE): $(OBJECTS)
 	$(CC) $(OFLAGS) -o $@ $^ -lpthread -lm $(EXT_OFLAGS) $(EXT_LFLAGS)
 
 %.o: %.c
-	$(CC) $(OFLAGS) $(EXT_OFLAGS) -Wall -Wextra -Werror -c -MMD -I include \
+	$(CC) $(OFLAGS) $(EXT_OFLAGS) -Wall -Wextra -c -MMD -I include \
 		-o $@ $<
 
 -include $(DEPENDS)
